@@ -1,28 +1,33 @@
-<!-- Banner Header with Animated Typing Effect -->
+<!-- Animated Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff41&height=200&section=header&text=Khaled%20Abdelgalil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Student%20%7C%20Network%20%26%20Cloud%20Security%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:003b2b,100:00ff88&height=175&section=header&text=KHALED%20ABDELGALIL&fontSize=40&fontColor=ffffff&animation=twinkling&desc=Cybersecurity%20%7C%20Network%20%26%20Cloud%20Security&descAlignY=66&descSize=16" width="100%" />
 </div>
 
-<!-- Dynamic Typing Terminal Line -->
+<!-- Typing Effect with Cyber Theme -->
 <div align="center">
-  <a href="https://github.com/khaled42x">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%5Broot%40khaled42x%5D%3A~%23+.%2Finit_security_profile.sh;Scanning+networks%2C+analyzing+packets+%26+hardening+systems...;Focused+on+Network+Security%2C+SOC+Operations+%26+Cloud+Architecture" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=900&color=00FF88&background=090D1600&center=true&vCenter=true&width=720&height=42&lines=%5Broot%40khaled42x%5D%3A~%23+loading_cyber_profile...;Network+Security+%7C+Packet+Analysis+%7C+SOC;Linux+%7C+Cisco+Packet+Tracer+%7C+Python+%26+C%2B%2B" alt="Typing SVG" />
 </div>
 
 <br/>
 
-<!-- Terminal About Me Box -->
+<!-- Cyber GIF Divider / Visual Accent -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="420" alt="Cyber Animation" />
+</div>
+
+<br/>
+
+<!-- Terminal Card -->
 <table>
   <tr>
     <td>
-      <b><code>khaled42x@kali:~$ whoami</code></b>
+      <b><code>khaled42x@kali:~$ ./profile.sh --verbose</code></b>
       <br/><br/>
       <ul>
-        <li>🎓 <b>Education:</b> 2nd-Year Cybersecurity Student at <i>Helwan International Technological University</i>.</li>
-        <li>🛡️ <b>Focus Areas:</b> Network Security, Packet Analysis, SOC Operations, Linux Administration & Cloud Security.</li>
-        <li>💻 <b>Current Labs:</b> Building Python log-analysis & anomaly detection scripts, simulating VLANs/ACLs in Cisco Packet Tracer, and practicing penetration testing labs on Kali & Metasploitable.</li>
-        <li>🎯 <b>Next Milestones:</b> CompTIA Security+ & Cloud Security Architecture.</li>
+        <li><b>Academic Track:</b> 2nd-Year Cybersecurity Student at <i>Helwan International Technological University</i>.</li>
+        <li><b>Core Focus:</b> Network Security, Traffic &amp; Log Analysis, SOC Operations, Linux Administration &amp; Cloud Security.</li>
+        <li><b>Practical Labs:</b> Python &amp; Pandas log/anomaly scripts, Cisco Packet Tracer (VLANs &amp; ACLs), Kali Linux &amp; Metasploitable practice.</li>
+        <li><b>Roadmap:</b> CompTIA Security+ &amp; Cloud Security Architecture.</li>
       </ul>
     </td>
   </tr>
@@ -30,62 +35,31 @@
 
 <br/>
 
-<!-- Tech Stack & Security Arsenal -->
-<h3 align="center">🛠️ Security Arsenal & Tech Stack</h3>
+<!-- Tech Stack Badges -->
+<h3 align="center">⚡ Arsenal &amp; Stack</h3>
 
 <div align="center">
-  <p><b>Security & Networking Tools</b></p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-003366?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux_Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-</div>
-
-<div align="center">
-  <p><b>Programming & Data Analysis</b></p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5_%26_CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-0D1117?style=for-the-badge&logo=kali-linux&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=nmap&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Packet%20Tracer-0D1117?style=for-the-badge&logo=cisco&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/VMware-0D1117?style=for-the-badge&logo=vmware&logoColor=00FF88" />
+  <br/>
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-0D1117?style=for-the-badge&logo=html5&logoColor=00FF88" />
 </div>
 
 <br/>
 
-<!-- Live GitHub Stats & Activity Radar -->
-<h3 align="center">📊 Live GitHub Telemetry</h3>
-
+<!-- Animated Snake Contribution Graph -->
+<h3 align="center">🐍 Contribution Snake</h3>
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=khaled42x&show_icons=true&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaled42x&layout=compact&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" />
-</div>
-
-<br/>
-
-<!-- Contribution Snake Animation / Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khaled42x&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="95%" />
-</div>
-
-<br/>
-
-<!-- Connect & Socials -->
-<div align="center">
-  <h3>📡 Establish Connection</h3>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=khaled42x&label=Profile%20Views&color=00ff41&style=flat-square" alt="Profile Views" />
-</div>
-
-<!-- Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff41&height=100&section=footer" width="100%" />
-</div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution graph" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width
