@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./network-defense.svg" alt="Firewall &amp; Intrusion Detection Simulation" width="820" />
+  <img src="https://github-readme-stats.vercel.app/api?username=khaled42x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="Khaled Abdelgalil GitHub Stats" />
 </p>
 
 <br/>
