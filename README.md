@@ -1,72 +1,84 @@
-<div align="center">
-  <img src="./cyber-radar.svg" alt="Khaled Abdelgalil - Cybersecurity Radar" width="100%" />
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0d1629" />
+      <stop offset="100%" stop-color="#09131e" />
+    </linearGradient>
+    <linearGradient id="cyberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7c4dff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
 
-<br/>
+  <rect width="900" height="220" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
 
-<table>
-  <tr>
-    <td>
-      <h3>About &amp; Focus</h3>
-      <p>
-        Second-year <b>Cybersecurity</b> undergraduate at <b>Helwan International Technological University</b>, focusing on <b>Network Security</b>, <b>Traffic &amp; Log Analysis</b>, <b>SOC Operations</b>, <b>Linux Administration</b>, and <b>Cloud Security Architecture</b>.
-      </p>
-      <ul>
-        <li><b>Network &amp; Protocol Labs:</b> VLAN segmentation, 802.1Q trunking, ACLs in Cisco Packet Tracer, and protocol behavior analysis.</li>
-        <li><b>Security &amp; Detection:</b> Python &amp; Pandas log inspection and anomaly detection workflows alongside hands-on labs in Kali Linux and Metasploitable.</li>
-        <li><b>Systems &amp; Cloud:</b> Linux system administration, firewalling, virtualization, and exploring cloud security engineering.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+  <g stroke="#162238" stroke-width="1">
+    <line x1="0" y1="55" x2="900" y2="55" />
+    <line x1="0" y1="110" x2="900" y2="110" />
+    <line x1="0" y1="165" x2="900" y2="165" />
+    <line x1="225" y1="0" x2="225" y2="220" />
+    <line x1="450" y1="0" x2="450" y2="220" />
+    <line x1="675" y1="0" x2="675" y2="220" />
+  </g>
 
-<br/>
+  <circle cx="120" cy="110" r="72" fill="url(#radarGlow)" />
+  <circle cx="120" cy="110" r="68" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="120" cy="110" r="44" fill="none" stroke="#00e5ff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 4" />
+  <circle cx="120" cy="110" r="20" fill="none" stroke="#00e5ff" stroke-opacity="0.4" stroke-width="1" />
+  <circle cx="120" cy="110" r="4" fill="#00e5ff" />
 
-<h3 align="center">Core Stack &amp; Tools</h3>
+  <g transform="translate(120, 110)">
+    <line x1="0" y1="0" x2="66" y2="0" stroke="#00e5ff" stroke-width="2.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite" />
+    </line>
+    <path d="M 0 0 L 66 0 A 66 66 0 0 0 46 -47 Z" fill="#00e5ff" fill-opacity="0.14">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite" />
+    </path>
+  </g>
 
-<div align="center">
-  <p><b>Security, Networking &amp; Virtualization</b></p>
-  <img src="https://img.shields.io/badge/Kali%20Linux-0f172a?style=for-the-badge&amp;logo=kali-linux&amp;logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Nmap-0f172a?style=for-the-badge&amp;logo=nmap&amp;logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Wireshark-0f172a?style=for-the-badge&amp;logo=wireshark&amp;logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0f172a?style=for-the-badge&amp;logo=cisco&amp;logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&amp;logo=linux&amp;logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/VMware-0f172a?style=for-the-badge&amp;logo=vmware&amp;logoColor=38bdf8" />
-</div>
+  <circle cx="148" cy="82" r="3.5" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="95" cy="135" r="3.5" fill="#a855f7">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite" />
+  </circle>
 
-<br/>
+  <text x="235" y="72" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0.5">
+    KHALED ABDELGALIL
+  </text>
+  <text x="235" y="102" fill="#38bdf8" font-family="Consolas, monospace" font-size="14">
+    CYBERSECURITY // NETWORK DEFENSE // CLOUD &amp; SOC
+  </text>
 
-<div align="center">
-  <p><b>Programming &amp; Data Analysis</b></p>
-  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&amp;logo=python&amp;logoColor=a855f7" />
-  <img src="https://img.shields.io/badge/C++-0f172a?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=a855f7" />
-  <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&amp;logo=pandas&amp;logoColor=a855f7" />
-  <img src="https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&amp;logo=numpy&amp;logoColor=a855f7" />
-  <img src="https://img.shields.io/badge/Bash-0f172a?style=for-the-badge&amp;logo=gnu-bash&amp;logoColor=a855f7" />
-  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-0f172a?style=for-the-badge&amp;logo=html5&amp;logoColor=a855f7" />
-</div>
+  <line x1="235" y1="126" x2="860" y2="126" stroke="#1e293b" stroke-width="2" />
+  <rect x="235" y="123" width="90" height="6" rx="3" fill="url(#cyberLine)">
+    <animate attributeName="x" values="235;770;235" dur="4.5s" repeatCount="indefinite" />
+  </rect>
 
-<br/>
+  
+  <g font-family="Consolas, monospace" font-size="11.5">
+    <rect x="235" y="148" width="195" height="30" rx="8" fill="#0f1e36" stroke="#0284c7" stroke-width="1" />
+    <circle cx="251" cy="163" r="4" fill="#22d3ee">
+      <animate attributeName="r" values="3;5;3" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="263" y="167" fill="#e0f2fe">PACKET MONITOR: ON</text>
 
-<h3 align="center">Active Focus Areas</h3>
+    <rect x="442" y="148" width="205" height="30" rx="8" fill="#171433" stroke="#7c3aed" stroke-width="1" />
+    <circle cx="458" cy="163" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;5;3" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="470" y="167" fill="#f3e8ff">THREAT ANALYSIS: LIVE</text>
 
-<div align="center">
-  <table>
-    <tr>
-      <th align="left">Domain</th>
-      <th align="left">What I'm Building &amp; Practicing</th>
-    </tr>
-    <tr>
-      <td><b>Network &amp; SOC</b></td>
-      <td>Traffic analysis, log parsing, VLAN/ACL topologies, and incident detection workflows.</td>
-    </tr>
-    <tr>
-      <td><b>Python for Security</b></td>
-      <td>Automating log checks, anomaly detection scripts with Pandas/NumPy, and tooling.</td>
-    </tr>
-    <tr>
-      <td><b>Cloud &amp; Systems</b></td>
-      <td>Linux hardening, identity/access concepts, and cloud security architecture labs.</td>
-    </tr>
-  </table>
-</div>
+    <rect x="659" y="148" width="200" height="30" rx="8" fill="#0d2626" stroke="#0d9488" stroke-width="1" />
+    <circle cx="675" cy="163" r="4" fill="#2dd4bf">
+      <animate attributeName="r" values="3;5;3" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="687" y="167" fill="#ccfbf1">CLOUD DEFENSE: READY</text>
+  </g>
+</svg>
