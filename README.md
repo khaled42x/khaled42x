@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khaled42x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="Khaled Abdelgalil GitHub Stats" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Firewall+%26+Intrusion+Detection+Simulation;Network+Defense+%26+SOC+Monitoring;Log+Parsing+%26+Cloud+Security+Architecture" alt="Firewall & Intrusion Detection Simulation" />
 </p>
 
 <br/>
