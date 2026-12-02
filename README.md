@@ -1,54 +1,58 @@
 <div align="center">
-
-![Khaled Abdelgalil Banner](./cyber-radar.svg)
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:002b1d,100:00ff41&height=140&section=header&text=Khaled%20Abdelgalil&fontSize=38&fontColor=ffffff&desc=Cybersecurity%20Student%20%7C%20Network%20%26%20Cloud%20Security&descAlignY=68&descSize=15" width="100%" />
 </div>
-
-<p align="center">
-  Cybersecurity student at <strong>Helwan International Technological University</strong> driven by how networks break—and how to architect them to stay resilient. Currently focused on <strong>Network Defense</strong>, <strong>SOC Operations</strong>, <strong>Log &amp; Anomaly Detection</strong>, and <strong>Cloud Security</strong>.
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Firewall+%26+Intrusion+Detection+Simulation;Network+Defense+%26+SOC+Monitoring;Log+Parsing+%26+Cloud+Security+Architecture" alt="Firewall & Intrusion Detection Simulation" />
-</p>
 
 <br/>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="33.33%">🛡️ Network &amp; SOC</th>
-      <th width="33.33%">🐍 Security Automation</th>
-      <th width="33.33%">☁️ Systems &amp; Cloud</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Packet inspection, VLANs &amp; ACLs in Cisco Packet Tracer, traffic monitoring, and incident detection.</td>
-      <td>Log parsing and anomaly detection scripts using Python, Pandas, NumPy, and Bash.</td>
-      <td>Linux hardening, firewall rules, virtualization labs, and Cloud Security architecture.</td>
-    </tr>
-  </tbody>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&height=45&lines=%5Broot%40khaled42x%5D%3A~%23+whoami;Cybersecurity+Student+%7C+Network+Security+%26+SOC;Linux+%7C+Packet+Tracer+%7C+Python+%26+C%2B%2B" alt="Typing SVG" />
+</div>
+
+<br/>
+
+<table>
+  <tr>
+    <td>
+      <b><code>khaled42x@kali:~$ cat about_me.txt</code></b>
+      <br/><br/>
+      <ul>
+        <li><b>Education:</b> 2nd-Year Cybersecurity Student at <i>Helwan International Technological University</i>.</li>
+        <li><b>Focus Areas:</b> Network Security, Packet Analysis, SOC Operations, Linux Administration &amp; Cloud Security.</li>
+        <li><b>Hands-on Labs:</b> Log analysis &amp; anomaly detection with Python/Pandas, VLANs &amp; ACLs in Cisco Packet Tracer, and practice labs on Kali Linux &amp; Metasploitable.</li>
+        <li><b>Certifications &amp; Goals:</b> CompTIA Security+ &amp; Cloud Security Architecture.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<h3 align="center">⚙️ Arsenal &amp; Technologies</h3>
+<h3 align="center">Security Arsenal &amp; Tech Stack</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/KALI%20LINUX-0D1117?style=for-the-badge&logo=kalilinux&logoColor=38BDF8" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/NMAP-0D1117?style=for-the-badge&logo=linux&logoColor=E2E8F0" alt="Nmap" />
-  <img src="https://img.shields.io/badge/WIRESHARK-0D1117?style=for-the-badge&logo=wireshark&logoColor=38BDF8" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/CISCO%20PACKET%20TRACER-0D1117?style=for-the-badge&logo=cisco&logoColor=38BDF8" alt="Cisco Packet Tracer" />
-  <img src="https://img.shields.io/badge/LINUX-0D1117?style=for-the-badge&logo=linux&logoColor=38BDF8" alt="Linux" />
-  <img src="https://img.shields.io/badge/VMWARE-0D1117?style=for-the-badge&logo=vmware&logoColor=38BDF8" alt="VMware" />
-</p>
+<div align="center">
+  <p><b>Security &amp; Networking</b></p>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-003366?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=A855F7" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
-  <img src="https://img.shields.io/badge/PANDAS-0D1117?style=for-the-badge&logo=pandas&logoColor=A855F7" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NUMPY-0D1117?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
-  <img src="https://img.shields.io/badge/BASH-0D1117?style=for-the-badge&logo=gnubash&logoColor=10B981" alt="Bash" />
-  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-0D1117?style=for-the-badge&logo=html5&logoColor=EC4899" alt="HTML5 & CSS3" />
-</p>
+<br/>
+
+<div align="center">
+  <p><b>Programming &amp; Data</b></p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5_%26_CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=khaled42x&label=Profile%20Views&color=00ff41&style=flat-square" alt="Profile Views" />
+</div>
