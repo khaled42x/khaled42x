@@ -1,33 +1,20 @@
-<!-- Animated Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:003b2b,100:00ff88&height=175&section=header&text=KHALED%20ABDELGALIL&fontSize=40&fontColor=ffffff&animation=twinkling&desc=Cybersecurity%20%7C%20Network%20%26%20Cloud%20Security&descAlignY=66&descSize=16" width="100%" />
-</div>
-
-<!-- Typing Effect with Cyber Theme -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=900&color=00FF88&background=090D1600&center=true&vCenter=true&width=720&height=42&lines=%5Broot%40khaled42x%5D%3A~%23+loading_cyber_profile...;Network+Security+%7C+Packet+Analysis+%7C+SOC;Linux+%7C+Cisco+Packet+Tracer+%7C+Python+%26+C%2B%2B" alt="Typing SVG" />
+  <img src="./cyber-radar.svg" alt="Khaled Abdelgalil - Cybersecurity Radar" width="100%" />
 </div>
 
 <br/>
 
-<!-- Cyber GIF Divider / Visual Accent -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="420" alt="Cyber Animation" />
-</div>
-
-<br/>
-
-<!-- Terminal Card -->
 <table>
   <tr>
     <td>
-      <b><code>khaled42x@kali:~$ ./profile.sh --verbose</code></b>
-      <br/><br/>
+      <h3>About &amp; Focus</h3>
+      <p>
+        Second-year <b>Cybersecurity</b> undergraduate at <b>Helwan International Technological University</b>, focusing on <b>Network Security</b>, <b>Traffic &amp; Log Analysis</b>, <b>SOC Operations</b>, <b>Linux Administration</b>, and <b>Cloud Security Architecture</b>.
+      </p>
       <ul>
-        <li><b>Academic Track:</b> 2nd-Year Cybersecurity Student at <i>Helwan International Technological University</i>.</li>
-        <li><b>Core Focus:</b> Network Security, Traffic &amp; Log Analysis, SOC Operations, Linux Administration &amp; Cloud Security.</li>
-        <li><b>Practical Labs:</b> Python &amp; Pandas log/anomaly scripts, Cisco Packet Tracer (VLANs &amp; ACLs), Kali Linux &amp; Metasploitable practice.</li>
-        <li><b>Roadmap:</b> CompTIA Security+ &amp; Cloud Security Architecture.</li>
+        <li><b>Network &amp; Protocol Labs:</b> VLAN segmentation, 802.1Q trunking, ACLs in Cisco Packet Tracer, and protocol behavior analysis.</li>
+        <li><b>Security &amp; Detection:</b> Python &amp; Pandas log inspection and anomaly detection workflows alongside hands-on labs in Kali Linux and Metasploitable.</li>
+        <li><b>Systems &amp; Cloud:</b> Linux system administration, firewalling, virtualization, and exploring cloud security engineering.</li>
       </ul>
     </td>
   </tr>
@@ -35,31 +22,51 @@
 
 <br/>
 
-<!-- Tech Stack Badges -->
-<h3 align="center">⚡ Arsenal &amp; Stack</h3>
+<h3 align="center">Core Stack &amp; Tools</h3>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Kali%20Linux-0D1117?style=for-the-badge&logo=kali-linux&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=nmap&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Packet%20Tracer-0D1117?style=for-the-badge&logo=cisco&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/VMware-0D1117?style=for-the-badge&logo=vmware&logoColor=00FF88" />
-  <br/>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-0D1117?style=for-the-badge&logo=html5&logoColor=00FF88" />
+  <p><b>Security, Networking &amp; Virtualization</b></p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-0f172a?style=for-the-badge&amp;logo=kali-linux&amp;logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Nmap-0f172a?style=for-the-badge&amp;logo=nmap&amp;logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Wireshark-0f172a?style=for-the-badge&amp;logo=wireshark&amp;logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0f172a?style=for-the-badge&amp;logo=cisco&amp;logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&amp;logo=linux&amp;logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/VMware-0f172a?style=for-the-badge&amp;logo=vmware&amp;logoColor=38bdf8" />
 </div>
 
 <br/>
 
-<!-- Animated Snake Contribution Graph -->
-<h3 align="center">🐍 Contribution Snake</h3>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution graph" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width
+  <p><b>Programming &amp; Data Analysis</b></p>
+  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&amp;logo=python&amp;logoColor=a855f7" />
+  <img src="https://img.shields.io/badge/C++-0f172a?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=a855f7" />
+  <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&amp;logo=pandas&amp;logoColor=a855f7" />
+  <img src="https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&amp;logo=numpy&amp;logoColor=a855f7" />
+  <img src="https://img.shields.io/badge/Bash-0f172a?style=for-the-badge&amp;logo=gnu-bash&amp;logoColor=a855f7" />
+  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-0f172a?style=for-the-badge&amp;logo=html5&amp;logoColor=a855f7" />
+</div>
+
+<br/>
+
+<h3 align="center">Active Focus Areas</h3>
+
+<div align="center">
+  <table>
+    <tr>
+      <th align="left">Domain</th>
+      <th align="left">What I'm Building &amp; Practicing</th>
+    </tr>
+    <tr>
+      <td><b>Network &amp; SOC</b></td>
+      <td>Traffic analysis, log parsing, VLAN/ACL topologies, and incident detection workflows.</td>
+    </tr>
+    <tr>
+      <td><b>Python for Security</b></td>
+      <td>Automating log checks, anomaly detection scripts with Pandas/NumPy, and tooling.</td>
+    </tr>
+    <tr>
+      <td><b>Cloud &amp; Systems</b></td>
+      <td>Linux hardening, identity/access concepts, and cloud security architecture labs.</td>
+    </tr>
+  </table>
+</div>
