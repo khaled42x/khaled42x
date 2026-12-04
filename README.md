@@ -1,6 +1,6 @@
 <div align="center">
 
-![Khaled Abdelgalil Banner](./cyber-radar.svg)
+![Khaled Abdeljalil Banner](./cyber-radar.svg)
 
 </div>
 
