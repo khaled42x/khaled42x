@@ -11,8 +11,8 @@
 <ul>
   <li><strong>Education:</strong> 2nd-Year Cybersecurity Student at Helwan International Technological University.</li>
   <li><strong>Focus Areas:</strong> Network Security, Packet Analysis, SOC Operations, Linux Administration &amp; Cloud Security.</li>
-  <li><strong>Hands-on Labs:</strong> Log analysis &amp; anomaly detection with Python/Pandas, VLANs &amp; ACLs in Cisco Packet Tracer, and practice labs on Kali Linux &amp; Metasploitable.</li>
-  <li><strong>Certifications &amp; Goals:</strong> CompTIA Security+ &amp; Cloud Security Architecture.</li>
+ <li><strong>Hands-on Labs (learning stage):</strong> Practicing log analysis with Python/Pandas, VLANs &amp; ACLs in Cisco Packet Tracer, and Kali Linux &amp; Metasploitable labs.</li>
+  <li><strong>Certifications &amp; Goals:</strong> studying for Security+ &amp; Cloud Security Architecture.</li>
 </ul>
 
 <p align="center">
